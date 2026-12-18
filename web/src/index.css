@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary brand colors */
+  --color-primary-50: #F0FDF4;
+  --color-primary-100: #DCFCE7;
+  --color-primary-200: #BBF7D0;
+  --color-primary-300: #86EFAC;
+  --color-primary-400: #4ADE80;
+  --color-primary-500: #22C55E;
+  --color-primary-600: #16A34A;
+  --color-primary-700: #15803D;
+  --color-primary-800: #166534;
+  --color-primary-900: #14532D;
+  --color-primary-950: #052E16;
+
+  /* Brand identity */
+  --color-brand-dark: #064E2B;
+  --color-brand-main: #15803D;
+  --color-brand-light: #84CC16;
+  --color-brand-accent: #A3E635;
+
+  /* Backgrounds */
+  --color-background-main: #F8FAF6;
+  --color-background-secondary: #F0F7ED;
+  --color-background-white: #FFFFFF;
+  --color-background-green: #EAF5E5;
+
+  /* Text */
+  --color-text-primary: #183B2B;
+  --color-text-secondary: #52645A;
+  --color-text-muted: #87948B;
+  --color-text-white: #FFFFFF;
+
+  /* Borders and effects */
+  --color-border-light: #E2E8DF;
+  --color-border-medium: #CBD5C0;
+
+  /* Status colors */
+  --color-status-success: #16A34A;
+  --color-status-warning: #EAB308;
+  --color-status-error: #DC2626;
+  --color-status-info: #0284C7;
+}
+
+@layer base {
+  html {
+    min-width: 320px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-width: 320px;
+    background-color: var(--color-background-main);
+    color: var(--color-text-primary);
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+      "Segoe UI", sans-serif;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
